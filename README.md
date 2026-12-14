@@ -2,11 +2,17 @@
 
 **A Flutter app that helps people with Type 1 diabetes estimate the insulin they need for an extra meal or snack.**
 
+<!-- Demo GIF: record a 15–30 second screen capture, save it as screenshots/demo.gif, then uncomment the line below.
+<p align="center"><img src="screenshots/demo.gif" width="250" alt="CarbSense demo"></p>
+-->
+
 People with Type 1 diabetes already follow a daily insulin plan from their doctor. The hard part is when they eat something *extra*, like a snack, a dessert or an unplanned meal. To estimate the extra insulin, they need to know how many carbohydrates that food contains. CarbSense lets them pick a common Pakistani food, choose how much they'll eat, and see the carbs and an approximate insulin dose in seconds.
 
 It also has a **Diet mode** for anyone who simply wants to keep an eye on their carbs.
 
 > **Status:** Beta. The Android APK is being tested by Type 1 diabetic users.
+
+📲 **[Download the Android APK (beta)](https://github.com/Rohma-creates/carbsense/releases)**: open the newest release and tap the `.apk` file under *Assets*.
 
 ---
 
@@ -102,4 +108,4 @@ I'm a self-taught Flutter developer, and I'd really value other eyes on my work.
 ## 👩‍💻 Author
 
 **Rohma Saeed**, Flutter Developer and Computer Engineer
-[GitHub](https://github.com/Rohma-creates) · [LinkedIn](https://www.linkedin.com/in/rohma-saeed)
+[Website](https://rohma-creates.github.io/) · [GitHub](https://github.com/Rohma-creates) · [LinkedIn](https://www.linkedin.com/in/rohma-saeed)
